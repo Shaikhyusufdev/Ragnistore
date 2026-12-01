@@ -103,3 +103,14 @@ header{transition:background .4s,padding .4s,transform .6s cubic-bezier(.2,.8,.2
 /* seo section */
 .seo{position:relative;z-index:1;max-width:900px;margin:0 auto;padding:10px 5vw 70px}.seo>p{color:var(--m);line-height:1.8;margin-bottom:24px}
 .faq details{border-bottom:1px solid #ffffff1f;padding:16px 0}.faq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:16px}.faq summary::after{content:"+";color:var(--g);font-size:1.3rem;transition:transform .3s}.faq details[open] summary::after{transform:rotate(45deg)}.faq p{color:var(--m);margin-top:10px;line-height:1.7}
+/* ---- inner pages (support, about, offers, categories) ---- */
+.hero.mini{min-height:62svh;grid-template-columns:1fr;padding-top:130px}
+.pg{max-width:860px;margin:0 auto;padding:130px 5vw 60px;position:relative;z-index:1}
+.pg h1{font:800 clamp(2rem,6vw,3.4rem)/1.1 'Playfair Display';margin:10px 0 22px}
+.pg h2{font:700 1.4rem 'Playfair Display';color:var(--g);margin:34px 0 10px}
+.pg p,.pg li{color:var(--m);line-height:1.8;margin-bottom:12px}.pg ul{padding-left:20px}
+.pg a:not(.btn),.seo a{color:var(--g);text-decoration:underline}
+.intro{max-width:700px;margin:-8px auto 34px;text-align:center;color:var(--m);line-height:1.8}
+footer nav.fl{margin:0 0 18px}
+footer nav.fl a{border:0;padding:6px 10px;font-size:.92rem;color:var(--m)}
+footer nav.fl a:hover{background:none;color:var(--g);transform:none}
