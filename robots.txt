@@ -3,4 +3,5 @@ Allow: /
 Disallow: /admin.html
 Disallow: /api/
 
+Disallow: /admin.html
 Sitemap: https://ragnibags.store/sitemap.xml
